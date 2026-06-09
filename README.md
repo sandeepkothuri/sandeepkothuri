@@ -2,7 +2,7 @@
 
 # Hey, I'm Sandeep 👋
 
-**Marketing & Data Analyst** · Long Beach, CA
+**Information Systems Graduate · Data & Marketing Analyst**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sandeep-kothuri-9b99142b6/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://sandeepkothuri.github.io)
@@ -14,16 +14,14 @@
 
 ## About Me
 
-I'm a **Marketing & Data Analyst** with an M.S. in Information Systems from CSULB. I build data pipelines, dashboards, and models that turn messy business data into clear decisions.
-
-Currently at **Morgan Stanley** building an AI-driven client acquisition engine for wealth management, including HNW scoring, multi-touch attribution pipelines, and Power BI/Tableau dashboards.
+M.S. in Information Systems from **CSULB (2025)** and B.Tech in Computer Science from **SRM University AP (2023)**. I identify key earning insights from large datasets and leverage SQL, Python, and web technologies to drive data-driven decision-making and efficiency.
 
 ```python
 sandeep = {
-    "role":      "Marketing Analyst @ Morgan Stanley",
-    "education": "M.S. Information Systems, CSULB 2025",
-    "stack":     ["Python", "SQL", "Tableau", "Power BI", "Django", "scikit-learn"],
-    "interests": ["Marketing Analytics", "ML", "Data Viz", "Photography"],
+    "education": ["M.S. Information Systems — CSULB 2025",
+                  "B.Tech CSE — SRM University AP 2023"],
+    "stack":     ["Python", "SQL", "Tableau", "Power BI", "Django", "Excel", "Figma"],
+    "roles":     ["Data Analyst", "Digital Media Analyst", "Design & Data Viz"],
 }
 ```
 
@@ -36,9 +34,7 @@ sandeep = {
 <td width="50%">
 
 ### 📊 YouTube Monetization Study
-Analyzed **995 YouTube channels** to identify key revenue drivers using multiple linear regression.
-
-**R² = 0.76** · Top earner: **$86.8M/yr** · Key driver: **recent subscriber growth**
+Analyzed **995 YouTube channels** using statistical methods to identify key revenue drivers. Built a multiple linear regression model explaining **76% of earnings variability**, with recent subscriber growth as the most influential factor.
 
 `Python` `pandas` `scikit-learn` `matplotlib`
 
@@ -48,7 +44,7 @@ Analyzed **995 YouTube channels** to identify key revenue drivers using multiple
 <td width="50%">
 
 ### 🌍 Digital Carbon Footprint Analyzer
-Quantified CO₂ emissions from digital app usage using Excel and environmental metrics. Built Power BI and Tableau dashboards for per-app carbon footprint and what-if analysis.
+Analyzed digital app usage and quantified CO₂ emissions using Excel and publicly available environmental metrics. Built Power BI and Tableau dashboards for per-app carbon footprint and what-if behavior analysis.
 
 `Python` `matplotlib` `Power BI` `Tableau` `Excel`
 
@@ -60,19 +56,19 @@ Quantified CO₂ emissions from digital app usage using Excel and environmental 
 <td width="50%">
 
 ### 🏥 Medi Match
-Django-based healthcare app tracking **50+ patient records** across diagnoses, prescriptions, and clinical workflows. Built with a 6-member team across 3 core modules.
+Built data workflows and backend logic for tracking **50+ patient records**, diagnoses, and prescriptions in a Django-based healthcare app. 6-member team, 3 core modules, 20+ documented technical tasks.
 
-`Django` `PostgreSQL` `Bootstrap 5` `Python`
+`Django` `Python` `PostgreSQL` `Bootstrap` `HTML5` `CSS3`
 
 [View Repo →](https://github.com/sandeepkothuri/medi-match)
 
 </td>
 <td width="50%">
 
-### 🔍 YouTube Scam Comment Detector
-NLP-based classifier to detect scam comments in YouTube videos using text features and machine learning.
+### 🎬 Digital Media & Design
+Served as **Digital Media Analyst** at DIG Magazine and **Design & Data Visualization Volunteer** at 22 West Media, CSULB. Applied data visualization and design principles to real editorial workflows.
 
-`Python` `NLP` `scikit-learn` `pandas`
+`Tableau` `Power BI` `Figma` `Excel`
 
 [View Portfolio →](https://sandeepkothuri.github.io)
 
@@ -97,8 +93,8 @@ NLP-based classifier to detect scam comments in YouTube videos using text featur
 
 **Frameworks & Tools**
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 
 ---
