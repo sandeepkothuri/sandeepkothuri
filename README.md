@@ -16,7 +16,6 @@
 
 I'm a **Marketing & Data Analyst** with an M.S. in Information Systems from CSULB. I build data pipelines, dashboards, and ML models that turn messy business data into clear decisions.
 
-Currently at **Morgan Stanley** building an AI-driven client acquisition engine for wealth management — HNW scoring, multi-touch attribution, and Power BI/Tableau dashboards across millions of records.
 
 ```python
 sandeep = {
