@@ -5,7 +5,7 @@
 ### Data & Marketing Analyst · M.S. Information Systems, CSULB 2025
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sandeep-kothuri-9b99142b6/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-e94560?style=for-the-badge&logo=google-chrome&logoColor=white)](https://sandeepkothuri.github.io)
+[![Portfolio](https://img.shields.io/badge/Portfolio-e94560?style=for-the-badge&logo=google-chrome&logoColor=white)](https://sandeep-portfolio-2.vercel.app/maximal/index.html#work)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ksandy.c16@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sandeepkothuri)
 
